@@ -1,0 +1,1 @@
+﻿print("Projet Git initialisé")
